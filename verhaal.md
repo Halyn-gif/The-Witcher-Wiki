@@ -12,3 +12,8 @@ De oorlog tussen deze machten raakt vooral gewone mensen.
 
 Witchers zijn gemuteerde monsterjagers.  
 Ze worden als kind getraind en krijgen mutaties voor betere reflexen en kracht, maar veel kinderen overleven dit niet.
+## Belangrijke gebeurtenis: de aanval op Kaer Morhen
+
+Een van de bekende gebeurtenissen in de Witcher-wereld is de aanval op Kaer Morhen.  
+Tijdens deze aanval werden veel witchers gedood en werd een groot deel van hun kennis vernietigd.  
+Dit is een van de redenen waarom er zo weinig witchers over zijn.
