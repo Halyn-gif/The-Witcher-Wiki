@@ -1,6 +1,6 @@
 # Verhaal van de wereld van The Witcher
 
-De wereld van The Witcher speelt zich af op een continent waar mensen, elfen, dwergen, monsters en magie naast elkaar bestaan.  
+De wereld van The Witcher speelt zich af op een gevaarlijk continent vol mensen, elfen, dwergen, monsters en magie.    
 Er zijn verschillende koninkrijken die vaak met elkaar in oorlog zijn.
 
 ## Het Continent
